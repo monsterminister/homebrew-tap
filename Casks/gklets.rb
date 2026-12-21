@@ -1,6 +1,6 @@
 cask "gklets" do
-  version "1.0"
-  sha256 "68c49f03e1a061ac279bd14c8f60a3993a54b5c20bc19101c44ef9fffdb86ad8"
+  version "1.0.1"
+  sha256 "eebc129e17140883ea7892ccffcec5256c34c86f83a13971bc59c6b059cc07b5"
 
   url "https://github.com/monsterminister/gklets/releases/download/v#{version}/Gklets-#{version}.dmg"
   name "Gklets"
