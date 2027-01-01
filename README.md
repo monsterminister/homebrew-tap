@@ -1,10 +1,10 @@
-# monsterminister/homebrew-tap
+# pixelziege/homebrew-tap
 
 Homebrew casks for my apps.
 
 ```bash
-brew trust monsterminister/tap
-brew install --cask monsterminister/tap/gklets
+brew trust pixelziege/tap
+brew install --cask pixelziege/tap/gklets
 ```
 
 Homebrew only loads casks from taps you trust, hence the first line (needed once).
