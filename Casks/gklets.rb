@@ -2,10 +2,10 @@ cask "gklets" do
   version "1.0.2"
   sha256 "479e4b643719b7faacd03fef467c535f90c9c4e91fee2bc88ca2f6b15bbf0962"
 
-  url "https://github.com/monsterminister/gklets/releases/download/v#{version}/Gklets-#{version}.dmg"
+  url "https://github.com/pixelziege/gklets/releases/download/v#{version}/Gklets-#{version}.dmg"
   name "Gklets"
   desc "Shows the output of shell commands and pictures on the desktop"
-  homepage "https://monsterminister.github.io/gklets/"
+  homepage "https://pixelziege.github.io/gklets/"
 
   livecheck do
     url :url
