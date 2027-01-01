@@ -3,6 +3,7 @@
 Homebrew casks for my apps.
 
 ```bash
+brew tap pixelziege/tap
 brew trust pixelziege/tap
 brew install --cask pixelziege/tap/gklets
 ```
