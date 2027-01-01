@@ -8,7 +8,7 @@ brew trust pixelziege/tap
 brew install --cask pixelziege/tap/gklets
 ```
 
-Homebrew only loads casks from taps you trust, hence the first line (needed once).
+The first two lines are needed once: Homebrew only loads casks from taps you have added and trust.
 
 | Cask | App |
 |---|---|
